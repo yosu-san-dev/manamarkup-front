@@ -1,0 +1,117 @@
+/*
+Color Palette:
+#0B1D51 - Dark Blue
+#725CAD - Purple
+#8CCDEB - Light Blue
+#FFE3A9 - Soft Yellow
+*/
+
+:root {
+    --purple : #725CAD;
+    --dark-purple : #45356e;
+    --light-purple: rgb(230, 225, 255);
+
+    --light-text : #f2edff;
+    --dark-text : #400b51;
+}
+
+/* =============================== */
+/* Base Styles */
+/* =============================== */
+
+body,
+.body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    color: var(--dark-text);
+}
+
+h1, h2, h3, h4, p, span {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =============================== */
+/* Sign Up Section */
+/* =============================== */
+
+.signup-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+    background: linear-gradient(to bottom, white, var(--light-text));
+}
+
+.signup-container {
+    background-color: white;
+    border: 1px solid var(--light-purple);
+    border-radius: 16px;
+    padding: 40px 30px;
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.signup-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: var(--dark-text);
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-input {
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid var(--light-purple);
+    font-size: 16px;
+    outline: none;
+}
+
+.signup-input:focus {
+    border: 1px solid var(--purple);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.signup-btn {
+    padding: 12px;
+    background-color: var(--purple);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.signup-btn:hover {
+    background-color: var(--light-purple);
+    color: var(--dark-text);
+}
+
+.signup-note {
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--dark-text);
+}
+
+.signup-note a {
+    color: var(--purple);
+    text-decoration: none;
+}
+
+.signup-note a:hover {
+    text-decoration: underline;
+}

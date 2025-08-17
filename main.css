@@ -1,0 +1,381 @@
+/*
+Color Palette:
+#0B1D51 - Dark Blue
+#725CAD - Purple 
+#8CCDEB - Light Blue
+#FFE3A9 - Soft Yellow
+
+light
+
+--purple : #725CAD;
+    --light- : #f2edff;
+    --light-purple: rgb(233, 225, 255);
+    --dark-text : #400b51;
+    --dark-purple : #2e244a;
+    --dark-purple : #453869;
+    --white: white;
+    --light-purple: #b1a0b5;
+
+dark
+
+--purple : #435d4e;
+    --light- : #2c2f2e;
+    --light-purple: rgb(43, 43, 43);
+    --dark-text : #435d4e;
+    --dark-purple : rgb(43, 43, 43);
+    --dark-purple : rgb(50, 50, 50);
+    --white: rgb(43, 43, 43);
+    --light-purple: rgb(40, 40, 40);
+
+    --purple: #435d4e;  Replacing #725CAD 
+    --light-: #1a1a1a;   Dark background base 
+    --light-t-purple: #9dc5b4;  Slightly lighter than --light- 
+    --light-purple: #171717;  For gradients, section transitions 
+    --dark-text: #9dc5b4;   Text highlight on dark bg 
+    --dark-purple: #121212;   Main background 
+    --dark-purple: #181818;   Header/Footer dark bg 
+    --white: #121212;  Light text on dark bg 
+    --light-purple: #121212;  Muted gray for borders, inputs, etc. 
+
+*/
+
+:root {
+    --purple : #725CAD;
+    --dark-purple : #45356e;
+    --light-purple: rgb(230, 225, 255);
+    --back-purple: #2e244a;
+
+    --light-text : #f2edff;
+    --dark-text : #400b51;
+}
+
+/* =============================== */
+/* Base Styles */
+/* =============================== */
+
+body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    color: var(--dark-text);
+    background-color: white;
+}
+
+h1, h2, h3, h4, p, span {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =============================== */
+/* Overlay */
+/* =============================== */
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 998;
+    display: none;
+}
+
+/* =============================== */
+/* Side Panel */
+/* =============================== */
+
+  
+.trigger-btn {
+    margin: 20px;
+    padding: 10px 20px;
+    background-color: var(--light-purple);
+    color: var(--light-text);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+  
+.side-panel {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100%;
+    background-color: var(--light-text);
+    box-shadow: -2px 0 6px rgba(0,0,0,0.2);
+    transition: right 0.3s ease;
+    z-index: 999;
+}
+  
+.side-panel.open {
+    right: 0;
+}
+  
+.panel-content {
+    padding: 45px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.panel-content a {
+text-decoration: none;
+}
+
+.panel-content a:hover {
+    background-color: var(--dark-purple);
+    color: var(--light-text);
+}
+  
+.close-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#open-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+/* =============================== */
+/* Header */
+/* =============================== */
+
+.logo-icon {
+    background-color: white;
+    border-radius: 0px 0px 15px 15px;
+    padding: 10px;
+    width: 24px;
+    height: 24px;
+    margin-right: 15px;
+}
+
+.main-header {
+    color: var(--light-text);
+    padding: 15px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0px auto;
+}
+
+.header-left {
+    margin-right: 25px;
+    width: 44px;
+}
+
+.header-second{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+
+.header-left,
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--light-text);
+    text-decoration: none;
+}
+  
+.header-center a,
+.header-right a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: var(--dark-text);
+    font-size: 16px;
+}
+  
+.header-center {
+    flex: 4;
+    gap: 20px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding: 6px 10px;
+}
+
+.header-right {
+    flex: 3;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    gap: 20px;
+}
+
+.language-selector{
+    position: relative;
+}
+
+#lang-btn, .btn-2{
+    background-color: var(--back-purple);
+    border-radius: 10px;
+    padding: 6px 10px;
+    border: none;
+    color: var(--light-text);
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    transition: 0.3s ease;
+}
+
+#lang-btn:hover, .btn-2:hover, .btn-1:hover, .link-2:hover{
+    background-color: var(--light-purple);
+    color: var(--dark-text);
+}
+
+.link-2{
+    border-radius: 10px;
+    padding: 6px 10px;
+    transition: 0.3s ease;
+}
+
+#lang-btn:active, .btn-2:active, .btn-1:active{
+    background-color: var(--light-text);
+    color: var(--dark-purple);
+}
+
+.lang-menu{
+    min-width: 100px;
+}
+
+.lang-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    background-color: var(--light-purple);
+    color: var(--dark-text);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
+    overflow: hidden;
+    z-index: 10;
+    right: 0;
+}
+
+.lang-menu a{
+    display: block;
+    padding: 8px 12px;
+    color: var(--dark-text);
+    text-decoration: none;
+    font-size: 14px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.lang-menu a:hover{
+    background-color: var(--purple);
+    color: var(--light-text);
+    border-radius: 6px;
+}
+
+.container-5 {
+    display: none;
+    
+}
+
+/* =============================== */
+/* Footer */
+/* =============================== */
+
+.footer {
+    background-color: var(--dark-purple);
+    color: var(--light-text);
+}
+
+.container-4 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+.span-holder-3 span {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.span-holder-3 {
+    padding: 0px 0px 15px 0px;
+}
+
+.p-4 {
+    font-size: 14px;
+}
+
+.about-sum,
+.terms,
+.credit,
+.mail {
+    width: 270px;
+    padding: 15px;
+}
+
+.link-1 {
+    color: var(--light-purple);
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.mail-input {
+    width: 90%;
+    padding: 10px;
+    background-color: var(--light-purple);
+    outline: none;
+    border: 0px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.icon-2 {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+/* =============================== */
+/* Media Queries */
+/* =============================== */
+
+@media (max-width: 950px) {
+    .line {
+        display: none;
+    }
+
+    .main-header{
+        padding : 15px;
+    }
+}
+
+@media (max-width: 1050px) {
+     /* -- Header -- */
+    .container-5 {
+        display: flex;
+        font-weight: 700;
+        color: var(--light-);
+        justify-content: right;
+    }
+
+    .main-header{
+        justify-content: space-between;
+    }
+
+    .header-second {
+        display: none;
+    }
+}

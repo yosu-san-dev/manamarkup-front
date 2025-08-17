@@ -1,0 +1,71 @@
+/*
+Color Palette:
+#0B1D51 - Dark Blue
+#725CAD - Purple
+#8CCDEB - Light Blue
+#FFE3A9 - Soft Yellow
+*/
+
+:root {
+    --purple : #725CAD;
+    --dark-purple : #45356e;
+    --light-purple: rgb(230, 225, 255);
+    --back-purple: #2e244a;
+
+    --light-text : #f2edff;
+    --dark-text : #400b51;
+}
+
+/* =============================== */
+/* Base Styles */
+/* =============================== */
+
+body,
+.body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    color: #0B1D51;
+}
+
+h1, h2, h3, h4, p, span {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =============================== */
+/* About us */
+/* =============================== */
+
+.about-cnt {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: var(--light-purple) 1px solid;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.H-5 {
+    padding: 15px;
+}
+
+.about-text p {
+    font-family: 'Merriweather', serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--dark-text);
+    text-align: justify;
+    max-width: 800px;
+    margin: 10px auto;
+    letter-spacing: 0.02em;
+    word-spacing: 0.05em;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    padding: 0 10px;
+}

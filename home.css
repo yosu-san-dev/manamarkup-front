@@ -1,0 +1,367 @@
+/*
+Color Palette:
+#0B1D51 - Dark Blue
+#725CAD - Purple 
+#8CCDEB - Light Blue
+#FFE3A9 - Soft Yellow
+
+light
+
+--purple : #725CAD;
+    --light- : #f2edff;
+    --light-purple: rgb(233, 225, 255);
+    --dark-text : #400b51;
+    --dark-purple : #2e244a;
+    --dark-purple : #453869;
+    --white: white;
+    --light-purple: #b1a0b5;
+
+dark
+
+--purple : #435d4e;
+    --light- : #2c2f2e;
+    --light-purple: rgb(43, 43, 43);
+    --dark-text : #435d4e;
+    --dark-purple : rgb(43, 43, 43);
+    --dark-purple : rgb(50, 50, 50);
+    --white: rgb(43, 43, 43);
+    --light-purple: rgb(40, 40, 40);
+
+    --purple: #435d4e;  Replacing #725CAD 
+    --light-: #1a1a1a;   Dark background base 
+    --light-t-purple: #9dc5b4;  Slightly lighter than --light- 
+    --light-purple: #171717;  For gradients, section transitions 
+    --dark-text: #9dc5b4;   Text highlight on dark bg 
+    --dark-purple: #121212;   Main background 
+    --dark-purple: #181818;   Header/Footer dark bg 
+    --white: #121212;  Light text on dark bg 
+    --light-purple: #121212;  Muted gray for borders, inputs, etc. 
+
+*/
+
+:root {
+    --purple : #725CAD;
+    --dark-purple : #45356e;
+    --light-purple: rgb(230, 225, 255);
+    --back-purple: #2e244a;
+
+    --light-text : #f2edff;
+    --dark-text : #400b51;
+}
+
+/* =============================== */
+/* Base Styles */
+/* =============================== */
+
+body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    color: var(--dark-text);
+    background-color: white;
+}
+
+h1, h2, h3, h4, p, span {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =============================== */
+/* Calculator Section */
+/* =============================== */
+
+.calculator-1 {
+    text-align: center;
+    align-items: center;
+    padding: 98px 0 110px;
+    background: linear-gradient(white, white, var(--light-purple));
+}
+
+.landing-header {
+    display: flex;
+    flex: 1;
+}
+
+.row-1 {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+.title-1 {
+    padding: 0 15px;
+}
+
+.title-1 h1 {
+    font-weight: 900;
+    font-size: 42px;
+    font-family: Inter, sans-serif;
+    margin-bottom: 8px;
+}
+
+.title-1 p {
+    margin: 24px 0 16px;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: Inter, sans-serif;
+}
+
+.landing-input {
+    background-color: white;
+    border: 1px solid var(--light-purple);
+    border-radius: 14px;
+    padding: 6px;
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 900px;
+}
+
+.landing-input input {
+    background-color: white;
+    border: none;
+    outline: none;
+    padding: 10.5px 12px;
+    font-size: 18px;
+    color: var(--dark-text);
+    max-width: 800px;
+}
+
+.btn-1{
+    background-color: var(--purple);
+    border-radius: 10px;
+    padding: 6px 10px;
+    border: none;
+    color: var(--light-text);
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    padding: 10px 15px;
+    transition: 0.3s ease;
+}
+
+/* =============================== */
+/* User Info Section */
+/* =============================== */
+
+#hidden-section-1 {
+    margin-top: 10px;
+    padding: 50px 15px;
+    margin: 0px auto;
+    display: flex;
+}
+
+.container-1 {
+    margin: 0px auto;
+    flex-wrap: wrap;
+    padding: 20px 15px;
+}
+
+.user-info {
+    padding: 0 15px;
+}
+
+.room-1,
+.room-2 {
+    padding: 15px;
+    text-align: center;
+}
+
+.user-name {
+    border: 1px solid var(--purple);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-name p {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.user-name span {
+    font-size: 20px;
+    color: var(--dark-text);
+    margin: 0 0 15px 0;
+}
+
+.public-info {
+    border: 1px solid var(--purple);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.room-2 p {
+    font-size: 20px;
+}
+
+.room-2 span {
+    margin: 0;
+}
+
+.room-2 div {
+    margin: 15px 0;
+}
+
+.rate-statue {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.rate-box {
+    margin-bottom: 20px;
+    padding: 0 15px;
+}
+
+.rate-body {
+    padding: 20px;
+    border: 1px solid var(--purple);
+    border-radius: 8px;
+    width: 150px;
+    height: 54px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.btn-holder-1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 0 15px;
+}
+
+.reanlyse {
+    border: 1px solid var(--purple);
+    background-color: white;
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.reanlyse:hover {
+    background-color: var(--purple);
+    color: var(--light-text);
+}
+
+/* =============================== */
+/* Features Section */
+/* =============================== */
+
+.container-2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 20px;
+}
+
+.feature {
+    max-width: 300px;
+    padding: 20px;
+    margin: 0 15px;
+    text-align: center;
+}
+
+.line {
+    margin: 15px 0;
+    border: 1px solid var(--purple);
+    opacity: 0.2;
+}
+.span-holder-2 {
+    padding: 15px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.span-holder-2 span {
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.icon-holder-1 {
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.icon-1 {
+    width: 32px;
+    height: 32px;
+}
+
+/* =============================== */
+/* FAQs Section */
+/* =============================== */
+
+.container-3 {
+    background-color: var(--light-text);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 60px 30px;
+    margin: 0 auto;
+}
+
+.faq {
+    width: 900px;
+    padding: 20px 0px;
+}
+
+.H-4 {
+    margin: 15px 0px;
+    font-size: 32px;
+}
+
+.q-holder-1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-top: var(--purple) solid 0.5px;
+}
+
+.q-holder-1 p {
+    font-weight: 600;
+    font-size: 18px;
+    margin: 0px 10px 0px 0px;
+}
+
+.answer {
+    padding: 0px 20px 20px;
+    transition: 0.3 ease;
+}
+
+.q-holder-1 span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.show-1:hover {
+    color: var(--purple);
+    cursor: pointer;
+}
+
+.show-1:active {
+    opacity: 0.7;
+}

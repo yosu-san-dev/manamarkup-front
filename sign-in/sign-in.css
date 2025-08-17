@@ -1,0 +1,125 @@
+/*
+Color Palette:
+#0B1D51 - Dark Blue
+#725CAD - Purple
+#8CCDEB - Light Blue
+#FFE3A9 - Soft Yellow
+*/
+
+:root {
+    --purple : #725CAD;
+    --dark-purple : #45356e;
+    --light-purple: rgb(230, 225, 255);
+    --back-purple: #2e244a;
+
+    --light-text : #f2edff;
+    --dark-text : #400b51;
+}
+
+/* =============================== */
+/* Base Styles */
+/* =============================== */
+
+body,
+.body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    color: var(--dark-text);
+    background-color: white;
+}
+
+h1, h2, h3, h4, p, span {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =============================== */
+/* sign-in Section */
+/* =============================== */
+
+.sign-in-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 20px;
+    background: linear-gradient(to bottom, var(--light-text), white);
+}
+
+.sign-in-container {
+    background-color: white;
+    border: 1px solid var(--light-purple);
+    border-radius: 16px;
+    padding: 40px 30px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.sign-in-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: var(--dark-text);
+}
+
+.sign-in-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.sign-in-input {
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid var(--light-purple);
+    font-size: 16px;
+    outline: none;
+}
+
+.sign-in-input:focus {
+    border: 1px solid var(--purple);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.sign-in-btn {
+    padding: 12px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--purple);
+    border: none;
+    color: var(--light-text);
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.sign-in-btn:hover {
+    background-color: var(--light-purple);
+    color: var(--dark-purple);
+}
+
+.sign-in-btn:hover {
+    background-color: var(--light-text);
+}
+
+.sign-in-note {
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--dark-text);
+}
+
+.sign-in-note a {
+    color: var(--purple);
+    text-decoration: none;
+}
+
+.sign-in-note a:hover {
+    text-decoration: underline;
+} 
